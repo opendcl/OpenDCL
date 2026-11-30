@@ -1,5 +1,9 @@
 # OpenDCL
 
+[![OpenDCL palette, dialog, and Studio](https://www.opendcl.com/assets/screenshots/collage.png)](https://www.opendcl.com/)
+
+New to OpenDCL? Start at [opendcl.com](https://www.opendcl.com/).
+
 OpenDCL is a modern dialog and UI toolkit for AutoLISP programmers. It replaces AutoCAD's limited DCL (Dialog Control Language) with Windows forms and controls for use in AutoCAD and compatible platforms (BricsCAD, ZWCAD, GstarCAD, and others as supported by each release).
 
 This repository is the **source code** for OpenDCL Studio and Runtime (product
