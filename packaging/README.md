@@ -10,8 +10,8 @@ UpgradeCodes in `catalog.json` must match `scripts/build-wix.ps1`
 | WinGet | `OpenDCL.Studio` | `OpenDCL.Runtime` |
 | Chocolatey | `opendcl-studio` | `opendcl-runtime` |
 
-ARP **DisplayVersion** is the 3-part MSI `ProductVersion` (`10.1.202` for file
-`10.1.2.2`). WinGet manifests set `AppsAndFeaturesEntries.DisplayVersion` to
+ARP **DisplayVersion** is the 3-part MSI `ProductVersion` (`10.1.203` for file
+`10.1.2.3`). WinGet manifests set `AppsAndFeaturesEntries.DisplayVersion` to
 that value and `PackageVersion` to the 4-part tag.
 
 Studio language: WinGet `--locale de-DE` (InstallerLocale); Chocolatey
@@ -26,13 +26,13 @@ After `dist\<ver>\` exists (and the GitHub Release `v<ver>` is public, so
 download URLs work):
 
 ```powershell
-.\scripts\publish-package-managers.ps1 -ProductVersion 10.1.2.2
+.\scripts\publish-package-managers.ps1 -ProductVersion 10.1.2.3
 ```
 
 Dry run (write `packaging\out\<ver>\` only):
 
 ```powershell
-.\scripts\publish-package-managers.ps1 -ProductVersion 10.1.2.2 -SkipPush -SkipSubmit
+.\scripts\publish-package-managers.ps1 -ProductVersion 10.1.2.3 -SkipPush -SkipSubmit
 ```
 
 | Env | Used for |

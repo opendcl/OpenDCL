@@ -28,7 +28,7 @@
 [CmdletBinding()]
 param(
   [string] $OpenDclRoot = "",
-  [string] $ProductVersion = "10.1.2.2",
+  [string] $ProductVersion = "10.1.2.3",
   [string] $Configuration = "Release",
   [string] $DestDir = "",
   [string] $SourceDir = ""

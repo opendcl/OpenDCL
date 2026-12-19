@@ -30,11 +30,11 @@
   Build configuration folder to harvest (default Release).
 
 .PARAMETER ProductVersion
-  MSI 3-part ProductVersion. Default 10.1.202 encodes file version 10.1.2.2
+  MSI 3-part ProductVersion. Default 10.1.203 encodes file version 10.1.2.3
   as major.minor.(patch*100+revision) for MSI upgrade comparison.
 
 .PARAMETER ModuleVersion
-  Merge module 4-part version (default 10.1.2.2).
+  Merge module 4-part version (default 10.1.2.3).
 
 .PARAMETER WixBin
   Path to candle.exe/light.exe directory. Auto-detected if empty.
@@ -65,8 +65,8 @@
 param(
   [string] $OpenDclRoot = "",
   [string] $Configuration = "Release",
-  [string] $ProductVersion = "10.1.202",
-  [string] $ModuleVersion = "10.1.2.2",
+  [string] $ProductVersion = "10.1.203",
+  [string] $ModuleVersion = "10.1.2.3",
   [string] $WixBin = "",
   [string] $OutDir = "",
   [string[]] $Languages = @(),
